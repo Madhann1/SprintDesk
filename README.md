@@ -79,6 +79,8 @@ Growing engineering teams frequently struggle with fragmented task lists, untrac
 SprintDesk/
 ├── .gitignore
 ├── README.md
+├── docs/
+│   └── screenshots/
 ├── backend/
 │   ├── .env.example
 │   ├── package.json
@@ -314,18 +316,25 @@ npm run build
 
 ---
 
-## 13. Screenshots
+## 13. Application Screenshots
 
-Place captured UI screenshots inside `docs/screenshots/` using these filenames:
+<!-- Place actual captured application screenshots inside docs/screenshots/ using the filenames below. -->
+> Actual application screenshots should be placed inside `docs/screenshots/`.
 
-- `docs/screenshots/login.png` — Login page
-- `docs/screenshots/dashboard.png` — Dashboard analytics & charts
-- `docs/screenshots/projects.png` — Projects overview
-- `docs/screenshots/tasks.png` — Task management table
-- `docs/screenshots/kanban.png` — Drag-and-drop Kanban board
-- `docs/screenshots/bug-tracker.png` — Bug tracker view
+### Login Page
+![SprintDesk Login](docs/screenshots/login.png)
 
-*(Note: Automated browser screenshot capture could not run because Chrome remote debugging was not active in the environment; capture and save these screenshots into `docs/screenshots/` before pushing to GitHub.)*
+### Dashboard
+![SprintDesk Dashboard](docs/screenshots/dashboard.png)
+
+### Projects Page
+![SprintDesk Projects](docs/screenshots/projects.png)
+
+### Tasks & Kanban Board
+![SprintDesk Tasks and Kanban Board](docs/screenshots/task-kanban.png)
+
+### Bug Tracker
+![SprintDesk Bug Tracker](docs/screenshots/bugs.png)
 
 ---
 
